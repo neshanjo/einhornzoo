@@ -6,6 +6,10 @@ Ein kleines Einhorn-Simulationsspiel für den Browser, gebaut mit [three.js](htt
 
 > Dieses Projekt wurde als Demo für **Claude Fable 5.2** erzeugt – der gesamte Code stammt aus einer Sitzung mit Claude Code.
 
+## Weitere Zoos
+
+Mit lokalen Modellen sind weitere Varianten entstanden: [weitere Einhornzoos](weitere/README.md) mit Live-Seiten, Prompt und Laufzeiten.
+
 ## Was man machen kann
 
 - **Einhörner erschaffen** – im Editor Fell, Mähne, Horn, Augen, Frisur, Muster, Flügel und Größe wählen oder ein Zufalls-Einhorn würfeln.
